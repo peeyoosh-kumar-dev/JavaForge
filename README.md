@@ -2,7 +2,7 @@
 
 Code repository of **Peeyoosh Kumar**, B.Tech CSE student aiming for a Java backend role.
 
-**GitHub:** [peeyoosh-kumar-dev](https://github.com/peeyoosh-kumar-dev) | **LinkedIn:** [add your link] | **Email:** [add your email]
+**GitHub:** [peeyoosh-kumar-dev](https://github.com/peeyoosh-kumar-dev) | **LinkedIn:** [peeyoosh-kumar](https://www.linkedin.com/in/peeyoosh-kumar) | **Email:** peeyoosh.engineer@gmail.com
 
 ## Tech Stack
 Java 21 | Spring Boot 3 | Spring Data JPA | Spring Security (JWT) | PostgreSQL/MySQL | Maven | JUnit 5 | Mockito | Docker | Git
