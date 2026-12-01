@@ -1,0 +1,29 @@
+# Java
+*.class
+*.log
+*.jar
+*.war
+hs_err_pid*
+
+# Build output
+target/
+build/
+out/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets and local config (never commit these)
+.env
+application-local.properties
+application-local.yml
+*.pem
