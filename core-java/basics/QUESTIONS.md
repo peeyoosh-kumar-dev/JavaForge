@@ -1,9 +1,9 @@
 # Basics Practice Questions
 
 ## 1. Program Structure and Fundamentals
-- [ ] `ProgramStructureDemo` - Write a class with main, a method outside main, and call it
-- [ ] `MultipleClassesInOneFile` - Put two classes in one file and run the one with main
-- [ ] `CommentsDemo` - Use single-line, multi-line and Javadoc comments
+- [x] `ProgramStructureDemo` - Write a class with main, a method outside main, and call it
+- [x] `MultipleClassesInOneFile` - Put two classes in one file and run the one with main
+- [x] `CommentsDemo` - Use single-line, multi-line and Javadoc comments
 - [ ] `NamingConventionsDemo` - Use correct names for classes, methods, variables and constants
 - [ ] `EscapeSequencesDemo` - Print \n, \t, \\, \" and \' in output
 - [ ] `AsciiTableDemo` - Print characters and their ASCII values from 65 to 122
