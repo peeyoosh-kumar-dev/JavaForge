@@ -4,9 +4,9 @@
 - [x] `ProgramStructureDemo` - Write a class with main, a method outside main, and call it
 - [x] `MultipleClassesInOneFile` - Put two classes in one file and run the one with main
 - [x] `CommentsDemo` - Use single-line, multi-line and Javadoc comments
-- [ ] `NamingConventionsDemo` - Use correct names for classes, methods, variables and constants
-- [ ] `EscapeSequencesDemo` - Print \n, \t, \\, \" and \' in output
-- [ ] `AsciiTableDemo` - Print characters and their ASCII values from 65 to 122
+- [x] `NamingConventionsDemo` - Use correct names for classes, methods, variables and constants
+- [x] `EscapeSequencesDemo` - Print \n, \t, \\, \" and \' in output
+- [x] `AsciiTableDemo` - Print characters and their ASCII values from 65 to 122
 - [ ] `VariableScopeDemo` - Show local, block and loop-variable scope
 - [ ] `DefaultValuesDemo` - Print the default values of instance and static variables of every type
 - [ ] `StaticBlockDemo` - Use a static block and show that it runs before main
